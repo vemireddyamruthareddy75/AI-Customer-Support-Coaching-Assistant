@@ -1,0 +1,15 @@
+
+fastapi
+uvicorn[standard]
+pydantic
+python-multipart
+pypdf
+sentence-transformers
+chromadb
+groq
+langgraph
+python-dotenv
+streamlit
+requests
+pandas
+reportlab

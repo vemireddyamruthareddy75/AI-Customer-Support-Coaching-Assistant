@@ -1,0 +1,7 @@
+.env
+chroma_db/
+sessions.db
+sessions_empty_backup.db
+__pycache__/
+node_modules/
+.venv/
